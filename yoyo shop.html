@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yo Yo Shop - Dress Store</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #fff0f5;
+    }
+    header {
+      background-color: #ff1493;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #333;
+      overflow: hidden;
+    }
+    nav a {
+      float: left;
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background-color: #555;
+    }
+    .container {
+      padding: 20px;
+    }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .product {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      width: 280px;
+      padding: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 6px;
+      height: 350px;
+      object-fit: cover;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    h2 {
+      text-align: center;
+    }
+    @media (max-width: 768px) {
+      .product {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Yo Yo Shop</h1>
+    <p>Trendy Dresses for Every Occasion</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Dresses</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container" id="home">
+    <h2>Welcome to Yo Yo Shop</h2>
+    <p>Explore stylish, comfortable, and elegant dresses curated just for you.</p>
+  </div>
+
+  <div class="container" id="products">
+    <h2>Our Dress Collection</h2>
+    <div class="products">
+      <!-- Casual Dress -->
+      <div class="product">
+        <img src="https://via.placeholder.com/300x400?text=Casual+Dress" alt="Casual Dress">
+        <h3>Casual Dress</h3>
+        <p>Perfect for everyday wear.<br><strong>$35.00</strong></p>
+      </div>
+
+      <!-- Party Dress -->
+      <div class="product">
+        <img src="https://via.placeholder.com/300x400?text=Party+Dress" alt="Party Dress">
+        <h3>Party Dress</h3>
+        <p>Shiny and bold – for a night to remember.<br><strong>$59.00</strong></p>
+      </div>
+
+      <!-- Evening Gown -->
+      <div class="product">
+        <img src="https://via.placeholder.com/300x400?text=Evening+Gown" alt="Evening Gown">
+        <h3>Evening Gown</h3>
+        <p>Elegant long dress for formal events.<br><strong>$120.00</strong></p>
+      </div>
+
+      <!-- Maxi Dress -->
+      <div class="product">
+        <img src="https://via.placeholder.com/300x400?text=Maxi+Dress" alt="Maxi Dress">
+        <h3>Maxi Dress</h3>
+        <p>Floral, flowy, and fabulous.<br><strong>$45.00</strong></p>
+      </div>
+
+      <!-- Cocktail Dress -->
+      <div class="product">
+        <img src="https://via.placeholder.com/300x400?text=Cocktail+Dress" alt="Cocktail Dress">
+        <h3>Cocktail Dress</h3>
+        <p>Perfect for semi-formal occasions.<br><strong>$65.00</strong></p>
+      </div>
+
+      <!-- Office Dress -->
+      <div class="product">
+        <img src="https://via.placeholder.com/300x400?text=Office+Dress" alt="Office Dress">
+        <h3>Office Dress</h3>
+        <p>Look sharp and stylish at work.<br><strong>$50.00</strong></p>
+      </div>
+
+      <!-- Little Black Dress -->
+      <div class="product">
+        <img src="https://via.placeholder.com/300x400?text=Little+Black+Dress" alt="Little Black Dress">
+        <h3>Little Black Dress</h3>
+        <p>A timeless classic for every wardrobe.<br><strong>$70.00</strong></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="about">
+    <h2>About Yo Yo Shop</h2>
+    <p>Yo Yo Shop is your go-to destination for fashionable, high-quality dresses. We focus on making every woman feel confident and stylish for any occasion.</p>
+  </div>
+
+  <div class="container" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: hello@yoyoshop.com</p>
+    <p>Phone: +1 234 567 8901</p>
+    <p>Address: 101 Fashion Avenue, New York, NY</p>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Yo Yo Shop. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
